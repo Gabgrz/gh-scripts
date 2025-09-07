@@ -1,4 +1,4 @@
-# gh-scripts
+# GitHub CLI scripts
 
 GitHub CLI utility scripts.
 
