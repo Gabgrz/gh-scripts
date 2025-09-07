@@ -1,2 +1,7 @@
 # gh-scripts
-Scripts for GitHub CLI.
+
+GitHub CLI utility scripts.
+
+## Scripts
+
+- `list-repos.sh` - List GitHub repositories
